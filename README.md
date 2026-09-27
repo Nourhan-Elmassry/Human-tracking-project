@@ -70,9 +70,9 @@ Open your browser at `http://localhost:5000`.
 ---
 
 ## 👤 Author
-**Ahmed Monir Almassri**
-*Student ID: 120220138*
-*Graduation Project - Computer Engineering at IUGaza*
+**Nourhan Muneer Almassri**
+*Student ID: 220220164*
+*Deep learning & vision system course Project - Computer Engineering at IUGaza*
 
 ---
 

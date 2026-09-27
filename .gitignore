@@ -1,0 +1,14 @@
+*.mp4
+*.pt
+__pycache__/
+*.pyc
+.playwright-cli/
+.env
+venv/
+App/build/
+App/.dart_tool/
+App/ios/
+App/android/
+App/linux/
+App/macos/
+App/windows/
